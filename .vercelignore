@@ -1,0 +1,5 @@
+tests/
+test-*.sqlite
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
